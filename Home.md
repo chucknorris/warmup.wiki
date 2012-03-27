@@ -1,13 +1,16 @@
 # WarmuP
 
 ## Overview
-WarmuP allows you to define templates for entire projects and change them as technology changes and you learn new things. The templates are kept in source control. Both SVN and Git are supported places to keep your templates.  
+WarmuP allows you to define templates for entire projects and change them as technology changes and you learn new things. The templates are kept in source control. Both SVN and Git are supported places to keep your templates. You can also keep your templates in folders and that is the default methodology used currently.   
+  
+WarmuP is not just about Visual Studio solutions, it can template any set of text files/folders.  
   
 ## Getting started with WarmuP  
+You define a template using `__NAME__` (note the double underscore) as part of file/folder names and inside of files. Then you run warmup telling it what you want to replace __NAME__ with. 
   
-in the location you wan the new solution to reside run:  
-  `[warmuppath]warmup.exe [template] [newSolutionName]`  
-Ensure that the warmup.exe.config  has the correct path to your templates.  
+In the location you want the new solution to reside run:  
+  `[warmuppath]warmup.exe template replacementName [targetDirectoryIfDifferentThanReplacementName]`  
+Ensure that the warmup.exe.config has the correct path to your templates.  
   
 ## Get WarmuP  
 ### Gems  

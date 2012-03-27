@@ -17,8 +17,8 @@ WarmuP will also replace custom tokens with pre-configured values.
   
 ### Custom Replacement Tokens
 You can add custom replacement tokens to WarmuP by adding them to the configuration. You can also run a command to add them to the configuration from the command line.  
-    `warmup addTextReplacement findName replacementName`  
-Ex: `warmup addTextReplacement __COMPANY__ "Somewheres, Intl"`  
+     `warmup addTextReplacement findName replacementName`  
+i.e. `warmup addTextReplacement __COMPANY__ "Somewheres, Intl"`  
   
 ## Get WarmuP  
 ### Gems  

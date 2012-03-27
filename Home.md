@@ -7,18 +7,27 @@ WarmuP is not just about Visual Studio solutions, it can template any set of tex
   
 ## Getting started with WarmuP  
 ###Token Replacement
-You define a template using `__NAME__` (note the double underscore) as part of file/folder names and inside of files. Then you run WarmuP telling it what you want to replace __NAME__ with. 
+You define a template using `__NAME__` (note the double underscore) as part of file/folder names and inside of files. Then you run WarmuP telling it what you want to replace `__NAME__` with. 
   
 In the location you want the generated template to reside run:  
-  `[warmuppath]warmup.exe template replacementName [targetDirectoryIfDifferentThanReplacementName]`  
+     `[warmuppath]warmup template replacementName [targetDirectoryIfDifferentThanReplacementName]`  
+i.e. `warmup mvctemplate NewBob`  
+  
 Ensure that the warmup.exe.config has the correct path to your templates.  
   
 WarmuP will also replace custom tokens with pre-configured values.  
   
 ### Custom Replacement Tokens
-You can add custom replacement tokens to WarmuP by adding them to the configuration. You can also run a command to add them to the configuration from the command line.  
+You can add custom replacement tokens to WarmuP by adding them to the configuration. You can also run a command to add them to the configuration from the command line. WarmuP will also perform file/folder and text replacement for these values like it does `__NAME__`  
+  
      `warmup addTextReplacement findName replacementName`  
 i.e. `warmup addTextReplacement __COMPANY__ "Somewheres, Intl"`  
+  
+### Add New Templates to the Template Folder (Win Vista+)
+WarmuP uses symbolic links to add new templates to the template folder and will actually create the template folder in the correct location for the first template you add if it doesn't exist. This allows you to keep your templates in disparate locations and still take advantage of WarmuP from a central usage location.  
+  
+     `warmup addTemplateFolder templateName "fullPath"`
+i.e. `warmup addTemplateFolder mvctemplate "c:\code\somefolder\somerepository\mvctemplate"`
   
 ## Get WarmuP  
 ### Gems  

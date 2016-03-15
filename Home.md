@@ -7,7 +7,7 @@ WarmuP is not just about Visual Studio solutions, it can template any set of tex
   
 ## Getting started with WarmuP  
 ###Token Replacement
-See the following post by Rob - [Getting Started](http://devlicio.us/blogs/rob_reynolds/archive/2010/02/01/warmup-getting-started.aspx).  
+See the following post by Rob - [Getting Started](http://ferventcoder.com/robz/archive/2010/02/01/warmup-ndash-getting-started.aspx).  
   
 You define a template using `__NAME__` (note the double underscore) as part of file/folder names and inside of files. Then you run WarmuP telling it what you want to replace `__NAME__` with. 
   
